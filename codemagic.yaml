@@ -37,7 +37,7 @@ workflows:
     publishing:
       email:
         recipients:
-          - your-email@example.com
+          - sal770344025@gmail.com
         notifying:
           success: true
           failure: true
